@@ -145,7 +145,7 @@ const ko: LocalePack = {
     guide: [
       "<b>Chrome/Edge 데스크톱</b> 또는 <b>Android Chrome 148+</b>에서 이 페이지를 엽니다. (iPhone/iPad·Safari·인앱 브라우저 불가)",
       "USB <b>데이터 케이블</b>로 보드를 연결합니다. (충전 전용 케이블은 안 됩니다. 스마트폰은 <b>USB OTG 어댑터</b> 필요)",
-      "프로젝트를 고르고 <b>업로드 시작</b>을 누른 뒤, 포트 선택 창에서 보드(USB JTAG/serial debug unit)를 고릅니다.",
+      "프로젝트를 고르고 <b>업로드 시작</b>을 누른 뒤, 포트 선택 창에서 보드를 고릅니다. (Mac: USB JTAG/serial debug unit, Windows: USB 직렬 장치(COMx))",
       "연결이 안 되면 SuperMini의 <b>BOOT 버튼을 누른 채 USB를 다시 꽂은 뒤</b> 다시 시도하세요.",
       "VS Code 시리얼 모니터 등 <b>포트를 쓰고 있는 프로그램은 종료</b>해야 합니다.",
       "기본 업로드는 Wi-Fi 등 보드에 저장된 설정을 남깁니다. 다른 프로젝트로 바꾼 뒤 이상하게 동작하면 <b>전체 지우기</b>를 켜고 다시 올리세요.",
@@ -240,7 +240,7 @@ const en: LocalePack = {
     guide: [
       "Open this page in <b>Chrome/Edge on desktop</b> or <b>Chrome 148+ on Android</b>. (iPhone/iPad, Safari, and in-app browsers are not supported.)",
       "Connect the board with a USB <b>data cable</b>. (Charge-only cables won't work. Android phones need a <b>USB OTG adapter</b>.)",
-      "Pick a project, press <b>Start flashing</b>, then choose the board (USB JTAG/serial debug unit) in the port picker.",
+      "Pick a project, press <b>Start flashing</b>, then choose the board in the port picker. (Mac: USB JTAG/serial debug unit, Windows: USB Serial Device (COMx))",
       "If it won't connect, <b>hold the SuperMini's BOOT button while plugging the USB cable back in</b>, then try again.",
       "Close any program that is using the port, such as a VS Code serial monitor.",
       "Standard flashing keeps the settings stored on the board, such as Wi-Fi. If the board misbehaves after switching projects, turn on <b>Full erase</b> and flash again.",

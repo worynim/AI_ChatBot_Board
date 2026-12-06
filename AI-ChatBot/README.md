@@ -53,6 +53,8 @@ ESP32-C3 SuperMini 하나로 만드는 **손바닥 크기 AI 음성 비서**입�
 
 ## 시작하기
 
+처음이라면 **[STARTER.md](STARTER.md)** 를 보세요. 웹 플래셔로 펌웨어를 올리고 첫 대화까지 하는 가장 쉬운 방법만 담았습니다.
+
 제작, 펌웨어 빌드, 업로드, 첫 설정까지의 전체 과정은 **[BUILD_GUIDE.md](BUILD_GUIDE.md)** 를 참고하세요.
 
 **빌드 없이 업로드 (추천)**: Chrome/Edge에서 [웹 플래셔](https://worynim.github.io/AI_ChatBot_Board/)에 접속해 **AI 챗봇**을 고르고 업로드합니다.

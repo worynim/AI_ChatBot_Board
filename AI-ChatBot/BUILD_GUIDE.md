@@ -2,6 +2,8 @@
 
 이 문서를 따라 하면 PCB 조립부터 펌웨어 업로드, 첫 대화까지 할 수 있습니다.
 
+> 조립이 끝난 보드에 펌웨어만 올리려면 더 쉬운 **[STARTER.md](STARTER.md)** 를 보세요.
+
 1. [부품 준비](#1-부품-준비)
 2. [PCB 조립](#2-pcb-조립)
 3. [배선 확인](#3-배선-확인)
@@ -116,7 +118,7 @@ PCB 배선은 아래 핀 배치를 기준으로 합니다. 직접 배선하는 �
 1. ESP32-C3를 USB로 PC에 연결합니다. 드라이버는 필요 없습니다.
 2. 브라우저에서 **[AI ChatBot Board 웹 플래셔](https://worynim.github.io/AI_ChatBot_Board/)** 에 접속합니다.
 3. **AI 챗봇**을 고르고 **업로드 시작**을 누릅니다.
-4. 포트 선택 창에서 ESP32-C3를 고릅니다. 보통 "USB JTAG/serial debug unit"으로 보입니다.
+4. 포트 선택 창에서 ESP32-C3를 고릅니다. macOS에서는 "USB JTAG/serial debug unit", Windows에서는 "USB 직렬 장치(COMx)"로 보입니다.
    - 목록에 없거나 연결에 실패하면 [7.5 다운로드 모드](#75-업로드가-안-될-때-다운로드-모드로-강제-진입)로 들어간 뒤 다시 누릅니다.
 5. 진행 막대가 100%가 될 때까지 기다립니다(약 1분). 끝나면 보드가 자동으로 재부팅됩니다.
 
@@ -131,7 +133,7 @@ PCB 배선은 아래 핀 배치를 기준으로 합니다. 직접 배선하는 �
 1. ESP32-C3를 USB로 PC에 연결합니다.
 2. 브라우저에서 [ESP Tool (esptool-js)](https://espressif.github.io/esptool-js/)에 접속합니다.
 3. **Baudrate**를 `460800`으로 두고 **Connect**를 누릅니다.
-4. 포트 선택 창에서 ESP32-C3를 고릅니다. 보통 "USB JTAG/serial debug unit"으로 보입니다.
+4. 포트 선택 창에서 ESP32-C3를 고릅니다. macOS에서는 "USB JTAG/serial debug unit", Windows에서는 "USB 직렬 장치(COMx)"로 보입니다.
    - 목록에 없으면 [7.5 다운로드 모드](#75-업로드가-안-될-때-다운로드-모드로-강제-진입)로 들어간 뒤 다시 Connect를 누릅니다.
 5. (처음 올리거나 문제가 있을 때) **Erase Flash**를 눌러 기존 내용을 지웁니다. 저장된 Wi-Fi 정보도 함께 지워집니다.
 6. **Flash Address**에 **`0x0`** 을 입력하고, 파일에 `pocket-esp-ai-pcb-esp32c3.bin`을 고릅니다.
