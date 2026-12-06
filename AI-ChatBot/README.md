@@ -55,8 +55,8 @@ ESP32-C3 SuperMini 하나로 만드는 **손바닥 크기 AI 음성 비서**입�
 
 제작, 펌웨어 빌드, 업로드, 첫 설정까지의 전체 과정은 **[BUILD_GUIDE.md](BUILD_GUIDE.md)** 를 참고하세요.
 
-**빌드 없이 업로드 (추천)**: [Releases](https://github.com/worynim/AI_ChatBot_Board/releases)에서 `pocket-esp-ai-pcb-esp32c3.bin`을 내려받아
-Chrome/Edge의 [ESP Tool](https://espressif.github.io/esptool-js/)로 주소 `0x0`에 씁니다. ([가이드 4장](BUILD_GUIDE.md#4-펌웨어-업로드--쉬운-방법-추천))
+**빌드 없이 업로드 (추천)**: Chrome/Edge에서 [웹 플래셔](https://worynim.github.io/AI_ChatBot_Board/)에 접속해 **AI 챗봇**을 고르고 업로드합니다.
+([가이드 4장](BUILD_GUIDE.md#4-펌웨어-업로드--쉬운-방법-추천))
 
 직접 빌드 (ESP-IDF 터미널에서):
 

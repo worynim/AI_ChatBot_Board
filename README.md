@@ -11,7 +11,14 @@ ESP32-C3 SuperMini에 마이크, 스피커, OLED, 버튼 2개를 올린 **작은
 | [AI-ChatBot](AI-ChatBot) | "Hi ESP"로 부르는 AI 음성 비서 (xiaozhi-esp32 기반) | [README](AI-ChatBot/README.md) · [제작 가이드](AI-ChatBot/BUILD_GUIDE.md) |
 | [WALKIE-TALKIE](WALKIE-TALKIE) | 공유기 없이 기기끼리 통화하는 ESP-NOW 무전기 (누르고 말하기) | [README](WALKIE-TALKIE/README.md) |
 
-펌웨어 파일은 [Releases](https://github.com/worynim/AI_ChatBot_Board/releases)에서 받을 수 있습니다.
+## 웹 플래셔 — 빌드 없이 펌웨어 올리기
+
+**https://worynim.github.io/AI_ChatBot_Board/**
+
+Chrome 또는 Edge로 접속해 프로젝트를 고르고 **업로드 시작**을 누르면 됩니다. 프로그램 설치가 필요 없습니다.
+기본 업로드는 보드에 저장된 Wi-Fi 설정을 남깁니다.
+
+펌웨어 파일은 [Releases](https://github.com/worynim/AI_ChatBot_Board/releases)에서도 받을 수 있습니다.
 
 ## 보드 구성
 
@@ -68,6 +75,37 @@ VS Code의 ESP-IDF 확장을 쓸 때는 저장소 최상위가 아니라 **각 �
    ```
 3. 위 핀 배치를 그대로 쓰고, 프로젝트 폴더에 README.md를 둡니다.
 4. 이 문서의 **프로젝트** 표에 한 줄을 추가합니다.
+5. 웹 플래셔에 올리려면 아래 **웹 플래셔에 펌웨어 올리기**를 따릅니다.
+
+## 웹 플래셔에 펌웨어 올리기
+
+| 경로 | 내용 |
+| --- | --- |
+| `firmware/projects.json` | 웹 플래셔에 보일 프로젝트 목록 (직접 편집) |
+| `firmware/manifest.json` | 이미지 오프셋·크기·SHA-256 (스크립트가 생성) |
+| `firmware/<프로젝트>/` | 업로드할 `.bin` 파일 (스크립트가 복사) |
+| `tools/collect-firmware.mjs` | 빌드 결과를 `firmware/`로 모으는 스크립트 |
+| `web/` | 웹 플래셔 (Vite + TypeScript + esptool-js) |
+| `.github/workflows/deploy-web.yml` | `main`에 push하면 GitHub Pages로 배포 |
+
+1. 프로젝트를 빌드합니다(`idf.py build`). 각 프로젝트의 `build/flash_args`에 적힌 이미지를 그대로 씁니다.
+2. 새 프로젝트라면 `firmware/projects.json`에 항목을 추가합니다.
+   `id`(폴더 이름), `name`/`nameEn`, `icon`, `order`(목록 순서), `buildDir`, `readme`, `description`/`descriptionEn`, `note`/`noteEn`(선택),
+   `version`(선택, 없으면 빌드의 프로젝트 버전).
+3. 저장소 최상위에서 펌웨어를 모읍니다.
+   ```bash
+   node tools/collect-firmware.mjs                      # 전체
+   node tools/collect-firmware.mjs --project AI-ChatBot # 한 프로젝트만
+   ```
+4. `firmware/`의 변경을 커밋하고 push하면 웹 플래셔에 반영됩니다.
+
+웹 플래셔를 내 PC에서 확인하려면:
+
+```bash
+cd web
+npm install
+npm run dev    # http://localhost:5173/AI_ChatBot_Board/
+```
 
 ## 라이선스
 

@@ -1,1 +1,6 @@
 .DS_Store
+
+# 웹 플래셔
+web/node_modules/
+web/dist/
+web/public/firmware/

@@ -86,7 +86,9 @@ ESP32-C3 SuperMini 기반 PTT(누르고 말하기) 무전기.
 
 ## 빌드 / 플래시
 
-ESP-IDF 6.1 기준 (EIM으로 설치한 환경).
+빌드 없이 올리려면 Chrome/Edge에서 [웹 플래셔](https://worynim.github.io/AI_ChatBot_Board/)에 접속해 **무전기**를 고른다.
+
+직접 빌드할 때는 ESP-IDF 6.1 기준 (EIM으로 설치한 환경).
 
 ```sh
 source ~/.espressif/tools/activate_idf_v6.1.sh

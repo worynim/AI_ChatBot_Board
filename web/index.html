@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0b1020" />
+    <meta
+      name="description"
+      content="AI ChatBot Board(ESP32-C3)에 원하는 프로젝트 펌웨어를 브라우저에서 바로 올리세요."
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%A4%96%3C/text%3E%3C/svg%3E"
+    />
+    <title>AI ChatBot Board 웹 플래셔</title>
+  </head>
+  <body>
+    <div class="page">
+      <header class="hero">
+        <div class="hero__top">
+          <h1 class="hero__header">
+            <a
+              href="https://github.com/worynim/AI_ChatBot_Board#readme"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="hero__brand-link"
+              title="AI ChatBot Board GitHub README"
+            >
+              <span class="hero__logo" aria-hidden="true">🤖</span>AI ChatBot Board
+            </a>
+            <span class="hero__title-text" data-i18n="heroTitle">웹 플래셔</span>
+          </h1>
+          <div class="lang-switch" id="lang-switch" role="group" aria-label="Language / 언어">
+            <button type="button" data-locale="ko" aria-pressed="true">한국어</button>
+            <button type="button" data-locale="en" aria-pressed="false">English</button>
+          </div>
+        </div>
+        <p class="hero__lead" data-i18n="heroLead"></p>
+        <div class="hero__chips">
+          <span class="chip" id="chip-projects" data-i18n="chipLoading"></span>
+          <span class="chip">ESP32-C3 SuperMini · 4MB Flash</span>
+          <span class="chip" data-i18n="chipBrowser"></span>
+        </div>
+      </header>
+
+      <div id="browser-warning" class="banner banner--warn" hidden>
+        <strong data-i18n="warningTitle"></strong>
+        <span data-i18n-html="warningBody"></span>
+      </div>
+
+      <div id="load-error" class="banner banner--error" hidden></div>
+
+      <main class="layout">
+        <section class="panel" aria-labelledby="projects-title">
+          <div class="panel__head">
+            <h2 id="projects-title">
+              <span class="step">1</span>
+              <span data-i18n="projectsTitle"></span>
+            </h2>
+            <span class="panel__hint" id="project-count"></span>
+          </div>
+          <div id="project-grid" class="grid" data-i18n-aria-label="projectsAriaLabel"></div>
+        </section>
+
+        <section class="panel panel--flash" aria-labelledby="flash-title">
+          <div class="panel__head">
+            <h2 id="flash-title">
+              <span class="step">2</span>
+              <span data-i18n="flashTitle"></span>
+            </h2>
+          </div>
+
+          <div id="selection" class="selection selection--empty" aria-live="polite"></div>
+
+          <ul class="options">
+            <li>
+              <label class="check">
+                <input type="checkbox" id="opt-verify" checked />
+                <span data-i18n-html="verifyLabel"></span>
+              </label>
+            </li>
+            <li>
+              <label class="check">
+                <input type="checkbox" id="opt-erase" />
+                <span data-i18n-html="eraseLabel"></span>
+              </label>
+            </li>
+            <li id="webusb-option" hidden>
+              <label class="check">
+                <input type="checkbox" id="opt-webusb" />
+                <span data-i18n-html="webUsbLabel"></span>
+              </label>
+            </li>
+            <li>
+              <label class="select">
+                <span data-i18n="baudLabel"></span>
+                <select id="opt-baud">
+                  <option value="115200" data-i18n="baudStable"></option>
+                  <option value="460800" selected data-i18n="baudRecommended"></option>
+                  <option value="921600" data-i18n="baudFast"></option>
+                </select>
+              </label>
+            </li>
+          </ul>
+
+          <button id="flash-btn" class="btn btn--primary" type="button" disabled>
+            <span class="btn__icon" aria-hidden="true">⚡</span>
+            <span id="flash-btn-label"></span>
+          </button>
+
+          <div id="progress" class="progress" hidden>
+            <div class="progress__bar"><span id="progress-fill"></span></div>
+            <div class="progress__meta">
+              <span id="progress-label"></span>
+              <span id="progress-percent">0%</span>
+            </div>
+          </div>
+
+          <p id="status" class="status" role="status" aria-live="polite"></p>
+
+          <details class="log">
+            <summary data-i18n="logSummary"></summary>
+            <pre id="log" aria-live="off"></pre>
+          </details>
+        </section>
+
+        <section class="panel panel--guide" aria-labelledby="guide-title">
+          <div class="panel__head">
+            <h2 id="guide-title">
+              <span class="step">?</span>
+              <span data-i18n="guideHeading"></span>
+            </h2>
+          </div>
+          <ol class="guide" id="guide"></ol>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <span data-i18n="footerTagline"></span>
+        <span class="footer__right">
+          <span id="manifest-meta"></span>
+          <a
+            id="repo-link"
+            class="footer__link"
+            href="https://github.com/worynim/AI_ChatBot_Board"
+            target="_blank"
+            rel="noopener noreferrer"
+          ></a>
+        </span>
+      </footer>
+    </div>
+
+    <noscript>이 페이지를 사용하려면 JavaScript가 필요합니다. / This page requires JavaScript.</noscript>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

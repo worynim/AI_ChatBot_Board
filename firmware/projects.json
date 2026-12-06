@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "chip": "ESP32-C3",
+  "board": "AI ChatBot Board (ESP32-C3 SuperMini)",
+  "projects": [
+    {
+      "id": "AI-ChatBot",
+      "name": "AI 챗봇",
+      "nameEn": "AI ChatBot",
+      "icon": "🤖",
+      "order": 1,
+      "buildDir": "AI-ChatBot/xiaozhi-esp32/build",
+      "readme": "AI-ChatBot/README.md",
+      "description": "\"Hi ESP\"로 부르는 AI 음성 비서 (xiaozhi-esp32 기반). OLED에 움직이는 눈을 표시합니다.",
+      "descriptionEn": "AI voice assistant woken with \"Hi ESP\" (based on xiaozhi-esp32), with animated eyes on the OLED.",
+      "note": "처음 켜면 Wi-Fi 설정 모드로 들어갑니다. 휴대폰으로 AI-ChatBot-XXXX Wi-Fi에 접속해 집 Wi-Fi를 입력하세요.",
+      "noteEn": "On first boot it enters Wi-Fi setup mode. Join the AI-ChatBot-XXXX Wi-Fi from your phone and enter your home Wi-Fi."
+    },
+    {
+      "id": "WALKIE-TALKIE",
+      "name": "무전기",
+      "nameEn": "Walkie-Talkie",
+      "version": "1.0.0",
+      "icon": "📻",
+      "order": 2,
+      "buildDir": "WALKIE-TALKIE/build",
+      "readme": "WALKIE-TALKIE/README.md",
+      "description": "공유기 없이 근처 기기끼리 ESP-NOW로 통화하는 무전기. G0 버튼을 누르고 말합니다.",
+      "descriptionEn": "Push-to-talk walkie-talkie between nearby boards over ESP-NOW, no router needed. Hold G0 and talk.",
+      "note": "2대 이상이 필요합니다. G4 버튼으로 그룹(1~8)을 바꾸며, 같은 그룹끼리만 들립니다.",
+      "noteEn": "Needs two or more boards. G4 changes the group (1–8); only boards in the same group hear each other."
+    }
+  ]
+}
