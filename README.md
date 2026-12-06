@@ -28,6 +28,7 @@ ESP32-C3 SuperMini에 마이크, 스피커, OLED, 버튼 2개를 올린 **작은
 - BOM: [_Hardware/BOM_AI_ChatBot_V2_Schematic_V2_2026-12-06.pdf](_Hardware/BOM_AI_ChatBot_V2_Schematic_V2_2026-12-06.pdf) (원본 `.numbers` 파일도 같은 폴더에 있음)
 
 부품 구매 링크와 납땜 순서는 [제작 가이드](AI-ChatBot/BUILD_GUIDE.md)를 참고하세요.
+**납땜은 반드시 가이드(BOM)의 순서대로 해야 합니다.** 순서를 바꾸면 부품이 가려져 납땜할 수 없는 곳이 생깁니다.
 
 ### 핀 배치 (모든 프로젝트 공통)
 
