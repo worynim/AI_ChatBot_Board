@@ -410,10 +410,8 @@ Wi-Fi를 바꾸려면 기능 버튼(G0)을 **길게** 눌러 설정 모드로 �
 | `Skipping ... already exists` 후 빌드 안 됨 | `releases/` 폴더의 zip 삭제 후 재실행 |
 | 빌드는 되는데 화면이 안 나오고 이상하게 동작 | 보드 설정 없이 빌드됨. [6.3](#63-첫-빌드-releasepy) `release.py`로 다시 빌드 |
 | 계속 재부팅하고 Wi-Fi 설정 모드가 안 뜸 | OLED 미연결 또는 배선 오류 (OLED 초기화 실패 시 재부팅). OLED 배선과 주소(0x3C) 확인 |
-| OLED 화면 깨짐·노이즈 | I2C 1MHz 사용 중. SDA/SCL에 2.2k~4.7kΩ 풀업 추가, 또는 `pocket_wall_e_c3.cc`의 `scl_speed_hz`를 `400 * 1000`으로 |
 | 화면이 거꾸로 나옴 | `config.h`의 `DISPLAY_MIRROR_X/Y`를 `false`로 (OLED를 정방향으로 실장한 경우) |
 | AI 대답이 끊김 | 공유기와 거리, 2.4GHz 신호 세기 확인. 허브 대신 PC 직접 연결 또는 충분한 5V 전원 사용 |
-| 마이크가 반응을 안 함 | INMP441 L/R이 GND인지, SD가 G8인지 확인. G8은 일부 SuperMini에서 온보드 LED와 연결되어 있음 |
 | 경로 관련 빌드 오류 | 프로젝트 경로에 한글·공백 제거 |
 
 시리얼 로그(`idf.py -p <포트> monitor` 또는 VS Code의 Monitor)를 보면 대부분의 원인을 알 수 있습니다.
