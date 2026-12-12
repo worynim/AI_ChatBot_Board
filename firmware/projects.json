@@ -29,6 +29,20 @@
       "descriptionEn": "Push-to-talk walkie-talkie between nearby boards over ESP-NOW, no router needed. Hold G0 and talk.",
       "note": "2대 이상이 필요합니다. G4 버튼으로 그룹(1~8)을 바꾸며, 같은 그룹끼리만 들립니다.",
       "noteEn": "Needs two or more boards. G4 changes the group (1–8); only boards in the same group hear each other."
+    },
+    {
+      "id": "VOICE-PARROT",
+      "name": "음성 변조 앵무새",
+      "nameEn": "Voice Parrot",
+      "version": "1.0.0",
+      "icon": "🦜",
+      "order": 3,
+      "buildDir": "VOICE-PARROT/build",
+      "readme": "VOICE-PARROT/README.md",
+      "description": "G0 버튼을 누르고 말하면 녹음했다가 다람쥐·괴물·로봇·거꾸로·메아리 효과로 들려줍니다. 쉬는 동안 OLED에 앵무새 얼굴이 나옵니다.",
+      "descriptionEn": "Hold G0 and talk; it plays your voice back as a chipmunk, monster, robot, in reverse or with an echo. An animated parrot face shows on the OLED while idle.",
+      "note": "G4 버튼으로 효과를 바꾸면 마지막 녹음을 바로 다시 들려줍니다. 60초 동안 안 쓰면 잠들고, 아무 버튼이나 누르면 깨어납니다.",
+      "noteEn": "G4 changes the effect and replays the last recording. It sleeps after 60 s of no use; press any button to wake it."
     }
   ]
 }

@@ -10,6 +10,7 @@ ESP32-C3 SuperMini에 마이크, 스피커, OLED, 버튼 2개를 올린 **작은
 | [_Hardware](_Hardware) | 보드 회로도와 BOM | |
 | [AI-ChatBot](AI-ChatBot) | "Hi ESP"로 부르는 AI 음성 비서 (xiaozhi-esp32 기반) | [README](AI-ChatBot/README.md) · [시작하기](AI-ChatBot/STARTER.md) · [제작 가이드](AI-ChatBot/BUILD_GUIDE.md) |
 | [WALKIE-TALKIE](WALKIE-TALKIE) | 공유기 없이 기기끼리 통화하는 ESP-NOW 무전기 (누르고 말하기) | [README](WALKIE-TALKIE/README.md) |
+| [VOICE-PARROT](VOICE-PARROT) | 녹음한 목소리를 다람쥐·괴물·로봇·거꾸로·메아리 효과로 들려주는 음성 변조 앵무새 | [README](VOICE-PARROT/README.md) |
 
 ## 웹 플래셔 — 빌드 없이 펌웨어 올리기
 
@@ -63,6 +64,7 @@ VS Code의 ESP-IDF 확장을 쓸 때는 저장소 최상위가 아니라 **각 �
 | --- | --- |
 | AI-ChatBot | `AI-ChatBot/xiaozhi-esp32` |
 | WALKIE-TALKIE | `WALKIE-TALKIE` |
+| VOICE-PARROT | `VOICE-PARROT` |
 
 ## 새 프로젝트 추가하기
 
