@@ -8,6 +8,7 @@ ESP32-C3 SuperMini에 마이크, 스피커, OLED, 버튼 2개를 올린 **작은
 | 폴더 | 내용 | 문서 |
 | --- | --- | --- |
 | [_Hardware](_Hardware) | 보드 회로도와 BOM | |
+| [3d](3d) | 보드 3D 파일(STEP)과 3D 프린팅 케이스 | [케이스 README](3d/case/README.md) |
 | [AI-ChatBot](AI-ChatBot) | "Hi ESP"로 부르는 AI 음성 비서 (xiaozhi-esp32 기반) | [README](AI-ChatBot/README.md) · [시작하기](AI-ChatBot/STARTER.md) · [제작 가이드](AI-ChatBot/BUILD_GUIDE.md) |
 | [WALKIE-TALKIE](WALKIE-TALKIE) | 공유기 없이 기기끼리 통화하는 ESP-NOW 무전기 (누르고 말하기) | [README](WALKIE-TALKIE/README.md) |
 | [VOICE-PARROT](VOICE-PARROT) | 녹음한 목소리를 다람쥐·괴물·로봇·거꾸로·메아리 효과로 들려주는 음성 변조 앵무새 | [README](VOICE-PARROT/README.md) |
@@ -34,6 +35,7 @@ Chrome 또는 Edge로 접속해 프로젝트를 고르고 **업로드 시작**�
 
 - 회로도: [_Hardware/SCH_Schematic_V2_2026-12-07.pdf](_Hardware/SCH_Schematic_V2_2026-12-07.pdf)
 - BOM: [_Hardware/BOM_AI_ChatBot_V2_Schematic_V2_2026-12-06.pdf](_Hardware/BOM_AI_ChatBot_V2_Schematic_V2_2026-12-06.pdf) (원본 `.numbers` 파일도 같은 폴더에 있음)
+- 케이스: [3d/case](3d/case/README.md) (배터리 602535와 지름 30mm 스피커가 함께 들어가는 3D 프린팅용)
 
 부품 구매 링크와 납땜 순서는 [제작 가이드](AI-ChatBot/BUILD_GUIDE.md)를 참고하세요.
 **납땜은 반드시 가이드(BOM)의 순서대로 해야 합니다.** 순서를 바꾸면 부품이 가려져 납땜할 수 없는 곳이 생깁니다.
